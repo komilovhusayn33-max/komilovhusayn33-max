@@ -28,15 +28,11 @@
   <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css,nodejs,express,firebase,supabase,postgres,python,git,github,vercel,vscode&perline=9" alt="Tech stack" />
 </p>
 
-## 🚀 Featured projects
+## 🚀 Featured project
 
 | Project | About | Stack | Live |
 | --- | --- | --- | --- |
 | [**INTIZOM**](https://github.com/komilovhusayn33-max/INTIZOM) | Mo'minning intizomi — a daily discipline planner | React · TypeScript · Firebase · Gemini | [Open ↗](https://intizombyali.vercel.app) |
-| [**orifon**](https://github.com/komilovhusayn33-max/orifon) | Web app with AI features | React · TypeScript · Express · Gemini | [Open ↗](https://orifon.vercel.app) |
-| [**ona_tili_ilova**](https://github.com/komilovhusayn33-max/ona_tili_ilova) | Uzbek language (ona tili) learning app | JavaScript · Python · HTML/CSS | [Open ↗](https://project-no2up.vercel.app) |
-| [**linkhub**](https://github.com/komilovhusayn33-max/linkhub) | Personal links page | HTML · CSS · JavaScript | — |
-
 ## 📊 GitHub stats
 
 <p align="center">
